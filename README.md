@@ -23,7 +23,7 @@
 <a href="https://fetchlayer.dev/documentation/twitter"><img alt="docs" src="https://img.shields.io/badge/docs-fetchlayer.dev-111"></a>
 </p>
 
-A **Twitter search API** for real-time tweet search: the Latest tab returns posts that are seconds old, as JSON. Search X by keyword, phrase, hashtag, account or date with standard X search operators, page through results with cursors, and watch a search live, from your app or your AI agent. It is an official [FetchLayer](https://fetchlayer.dev/) client: one API key, no X developer account.
+A **Twitter search API** for real-time tweet search: on busy queries, the Latest tab returns posts that are seconds old, as JSON. Search X by keyword, phrase, hashtag, account or date with standard X search operators, page through results with cursors, and watch a search live, from your app or your AI agent. It is an official [FetchLayer](https://fetchlayer.dev/) client: one API key, no X developer account.
 
 - **Real-time:** the Latest tab returns the newest posts first. [Measured](#how-real-time-is-it-measured): on busy queries the newest result was 4 s old at p50 (6 s at p95).
 - **Operators:** `"exact phrase"`, `OR`, `-word`, `#hashtag`, `$cashtag`, `from:`, `to:`, `since:`, `filter:media`, … ([cookbook](#search-operators)).

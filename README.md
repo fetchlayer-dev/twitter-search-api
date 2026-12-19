@@ -10,6 +10,7 @@
 [![license](https://img.shields.io/github/license/fetchlayer-dev/twitter-search-api)](LICENSE)
 [![docs](https://img.shields.io/badge/docs-fetchlayer.dev-111)](https://fetchlayer.dev/documentation/twitter)
 [![uptime](https://status.fetchlayer.dev/badge/fetchlayer/uptime.svg?days=30&label=uptime&component=api)](https://status.fetchlayer.dev/)
+<!-- LIVE-BADGES -->
 [![MCP](https://img.shields.io/badge/MCP-ready-6E56CF)](https://fetchlayer.dev/mcp)
 
 A **Twitter search API** that returns tweets as JSON seconds after they are posted. Search X by keyword, phrase, hashtag, account or date with standard X search operators, page through results with cursors, and watch a search live, from your app or your AI agent. It is an official [FetchLayer](https://fetchlayer.dev/) client: one API key, no X developer account.
@@ -208,6 +209,8 @@ Yes, MIT. The API itself is hosted by FetchLayer.
 
 ## Related SDKs
 
+- [@fetchlayer/sdk](https://github.com/fetchlayer-dev/fetchlayer-js) — every platform in one typed JavaScript & TypeScript client (`npm i @fetchlayer/sdk`)
+- [fetchlayer-go](https://github.com/fetchlayer-dev/fetchlayer-go) — the Go SDK, every platform (`go get github.com/fetchlayer-dev/fetchlayer-go`)
 - [@fetchlayer/twitter](https://github.com/fetchlayer-dev/twitter-scraper-js): the full X (Twitter) SDK, with profiles, followers, replies, threads, quotes and video transcripts
 - [@fetchlayer/reddit](https://github.com/fetchlayer-dev/reddit-scraper-js): Reddit
 - [@fetchlayer/youtube](https://github.com/fetchlayer-dev/youtube-scraper-js): YouTube comments and transcripts

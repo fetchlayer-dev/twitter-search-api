@@ -3,9 +3,9 @@
 <p align="center">
 <a href="https://fetchlayer.dev/twitter-scraper">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img alt="FetchLayer X Search API: real-time tweet search" src="assets/banner.png" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fetchlayer-dev/twitter-search-api/main/assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fetchlayer-dev/twitter-search-api/main/assets/banner-light.svg">
+  <img alt="FetchLayer X Search API: real-time tweet search" src="https://raw.githubusercontent.com/fetchlayer-dev/twitter-search-api/main/assets/banner.png" width="100%">
 </picture>
 </a>
 </p>

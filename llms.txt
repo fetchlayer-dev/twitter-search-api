@@ -1,6 +1,6 @@
 # FetchLayer X (Twitter) Search API
 
-> Real-time X (Twitter) search as JSON for apps and AI agents. The Latest tab returns the newest posts first, seconds after posting. Standard X search operators, cursor paging, and a live monitor. One FetchLayer API key, no X developer account. Official client: @fetchlayer/twitter (npm), MIT.
+> Real-time X (Twitter) search as JSON for apps and AI agents. The Latest tab returns the newest posts first; on busy queries the newest result was 4 s old at p50 (6 s p95, n=32, measured 2026-12-19). Standard X search operators, cursor paging, and a live monitor. One FetchLayer API key, no X developer account. Official client: @fetchlayer/twitter (npm), MIT.
 
 ## Install and auth
 - `npm install @fetchlayer/twitter`

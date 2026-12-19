@@ -23,9 +23,9 @@
 <a href="https://fetchlayer.dev/documentation/twitter"><img alt="docs" src="https://img.shields.io/badge/docs-fetchlayer.dev-111"></a>
 </p>
 
-A **Twitter search API** that returns tweets as JSON seconds after they are posted. Search X by keyword, phrase, hashtag, account or date with standard X search operators, page through results with cursors, and watch a search live, from your app or your AI agent. It is an official [FetchLayer](https://fetchlayer.dev/) client: one API key, no X developer account.
+A **Twitter search API** for real-time tweet search: the Latest tab returns posts that are seconds old, as JSON. Search X by keyword, phrase, hashtag, account or date with standard X search operators, page through results with cursors, and watch a search live, from your app or your AI agent. It is an official [FetchLayer](https://fetchlayer.dev/) client: one API key, no X developer account.
 
-- **Real-time:** the Latest tab returns the newest posts first. [Measured below](#how-real-time-is-it-measured): the newest result was a few seconds old.
+- **Real-time:** the Latest tab returns the newest posts first. [Measured](#how-real-time-is-it-measured): on busy queries the newest result was 4 s old at p50 (6 s at p95).
 - **Operators:** `"exact phrase"`, `OR`, `-word`, `#hashtag`, `$cashtag`, `from:`, `to:`, `since:`, `filter:media`, … ([cookbook](#search-operators)).
 - **Cursor paging, typed fields, retries, and a live monitor** in the [`@fetchlayer/twitter`](https://github.com/fetchlayer-dev/twitter-scraper-js) SDK.
 - **Built for LLMs:** a ready-made `search_x` tool, an [MCP server](https://fetchlayer.dev/mcp), [AGENTS.md](AGENTS.md) and [llms.txt](llms.txt).
@@ -74,7 +74,20 @@ curl -X POST https://api.fetchlayer.dev/twitter/search \
 
 ## How real-time is it? (measured)
 
-<!-- MEASURED -->
+Measured on 2026-12-19, 10:15–10:18 UTC, through the public API with a production key: 32 searches on the Latest tab for high-volume queries (`news`, `the`, `love`, `good`), sent one at a time.
+
+| Metric | p50 | p95 | n |
+| --- | --- | --- | --- |
+| Newest result age: time from a post's `createdAt` to our response arriving, for the newest post returned | 4.0 s | 6.0 s | 32 |
+| Response time: request sent → full JSON received, from our test machine | 2.0 s | 3.6 s | 32 |
+
+All 32 searches returned results. Newest result age on busy queries shows how close to "now" the Latest tab reaches; it is not the delay for one particular post. Numbers vary with time of day, query and your network. Measure it yourself with the zero-dependency script:
+
+```bash
+export FETCHLAYER_API_KEY=...
+node bench/freshness.mjs                        # 4 queries x 5 rounds = 20 requests
+node bench/freshness.mjs --queries "bitcoin,ai" --rounds 10 --json results.json
+```
 
 ## Recipes
 
@@ -197,7 +210,7 @@ for (const t of tweets ?? []) console.log(`${t.createdAt} @${t.author?.handle}: 
 No. You need a FetchLayer API key, which is free to start (30 requests, no card) at [fetchlayer.dev/signin](https://fetchlayer.dev/signin).
 
 **How fresh are the results?**
-On the Latest tab the newest result was a few seconds old in our measurements; see [the numbers and the script](#how-real-time-is-it-measured) to check for yourself.
+On the Latest tab, for busy queries, the newest result was 4 s old at p50 and 6 s at p95 in our measurement (n=32, 2026-12-19); see [the numbers and the script](#how-real-time-is-it-measured) to check for yourself.
 
 **How do I get only new tweets since my last check?**
 Use `watchSearch()`, or keep the newest id you have and pass it as `sinceId`. The Latest tab is ordered newest first.

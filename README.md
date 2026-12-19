@@ -1,18 +1,22 @@
 # FetchLayer X (Twitter) Search API: real-time tweet search
 
+<p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
   <img alt="FetchLayer X Search API: real-time tweet search" src="assets/banner.png" width="100%">
 </picture>
+</p>
 
-[![npm](https://img.shields.io/npm/v/@fetchlayer/twitter?label=%40fetchlayer%2Ftwitter)](https://www.npmjs.com/package/@fetchlayer/twitter)
-[![license](https://img.shields.io/github/license/fetchlayer-dev/twitter-search-api)](LICENSE)
-[![docs](https://img.shields.io/badge/docs-fetchlayer.dev-111)](https://fetchlayer.dev/documentation/twitter)
-[![platforms](https://img.shields.io/endpoint?url=https%3A%2F%2Ffetchlayer.dev%2Fapi%2Fbadge%2Fplatforms&style=flat)](https://fetchlayer.dev/documentation)
-[![requests today](https://img.shields.io/endpoint?url=https%3A%2F%2Ffetchlayer.dev%2Fapi%2Fbadge%2Frequests-today&style=flat)](https://fetchlayer.dev/)
-[![MCP tools](https://img.shields.io/endpoint?url=https%3A%2F%2Ffetchlayer.dev%2Fapi%2Fbadge%2Fmcp-tools&style=flat)](https://fetchlayer.dev/mcp)
-[![uptime](https://status.fetchlayer.dev/badge/fetchlayer/uptime.svg?days=30&label=uptime&component=api)](https://status.fetchlayer.dev/)
+<p align="center">
+  <a href="https://www.npmjs.com/package/@fetchlayer/twitter"><img alt="npm" src="https://img.shields.io/npm/v/@fetchlayer/twitter?label=%40fetchlayer%2Ftwitter"></a>
+  <a href="LICENSE"><img alt="license" src="https://img.shields.io/github/license/fetchlayer-dev/twitter-search-api"></a>
+  <a href="https://fetchlayer.dev/documentation/twitter"><img alt="docs" src="https://img.shields.io/badge/docs-fetchlayer.dev-111"></a>
+  <a href="https://fetchlayer.dev/documentation"><img alt="platforms" src="https://img.shields.io/endpoint?url=https%3A%2F%2Ffetchlayer.dev%2Fapi%2Fbadge%2Fplatforms&amp;style=flat"></a>
+  <a href="https://fetchlayer.dev/"><img alt="requests today" src="https://img.shields.io/endpoint?url=https%3A%2F%2Ffetchlayer.dev%2Fapi%2Fbadge%2Frequests-today&amp;style=flat"></a>
+  <a href="https://fetchlayer.dev/mcp"><img alt="MCP tools" src="https://img.shields.io/endpoint?url=https%3A%2F%2Ffetchlayer.dev%2Fapi%2Fbadge%2Fmcp-tools&amp;style=flat"></a>
+  <a href="https://status.fetchlayer.dev/"><img alt="uptime" src="https://status.fetchlayer.dev/badge/fetchlayer/uptime.svg?days=30&amp;label=uptime&amp;component=api"></a>
+</p>
 
 A **Twitter search API** that returns tweets as JSON seconds after they are posted. Search X by keyword, phrase, hashtag, account or date with standard X search operators, page through results with cursors, and watch a search live, from your app or your AI agent. It is an official [FetchLayer](https://fetchlayer.dev/) client: one API key, no X developer account.
 

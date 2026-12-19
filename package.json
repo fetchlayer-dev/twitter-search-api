@@ -1,0 +1,30 @@
+{
+  "name": "twitter-search-api",
+  "private": true,
+  "version": "0.1.0",
+  "description": "FetchLayer X (Twitter) Search API: real-time tweet search as JSON for apps and AI agents. Examples, recipes and a freshness benchmark.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://fetchlayer.dev/",
+  "repository": { "type": "git", "url": "git+https://github.com/fetchlayer-dev/twitter-search-api.git" },
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "monitor": "tsx examples/live-monitor.ts",
+    "alerts": "tsx examples/keyword-alerts.ts",
+    "operators": "tsx examples/operators.ts",
+    "export": "tsx examples/export-csv.ts",
+    "agent": "tsx examples/ai-agent/claude.ts",
+    "bench": "node bench/freshness.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fetchlayer/twitter": "^0.2.0"
+  },
+  "devDependencies": {
+    "@anthropic-ai/sdk": "^1.23.0",
+    "@types/node": "^22.9.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.3"
+  },
+  "keywords": ["twitter-search-api", "x-api", "twitter-api", "tweet-search", "real-time", "twitter-data", "fetchlayer", "ai-agents", "llm", "mcp"]
+}

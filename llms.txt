@@ -1,0 +1,31 @@
+# FetchLayer X (Twitter) Search API
+
+> Real-time X (Twitter) search as JSON for apps and AI agents. The Latest tab returns the newest posts first, seconds after posting. Standard X search operators, cursor paging, and a live monitor. One FetchLayer API key, no X developer account. Official client: @fetchlayer/twitter (npm), MIT.
+
+## Install and auth
+- `npm install @fetchlayer/twitter`
+- Key: env var FETCHLAYER_API_KEY (free at https://fetchlayer.dev/signin: 30 requests, no card)
+- REST: POST https://api.fetchlayer.dev/twitter/search with `Authorization: Bearer <key>` and a JSON body
+- No code: `npx fetchlayer x` adds the FetchLayer MCP server to Claude Code, Codex, Cursor, VS Code and others
+
+## Search
+- `twitter.search({ query, product: "Latest" | "Top" | "People" | "Media" | "Lists", count, cursor })` → `{ tweets[], profiles[], nextCursor, itemCount, effectiveQuery }`
+- Tweet fields: id, createdAt, text, fullText, lang, url, author{handle,name,followersCount,verified}, counts{likes,reposts,replies,quotes,bookmarks,views}, media[], isQuote, quotedTweet, isRetweet, retweetedTweet, conversationId, inReplyToStatusId
+- Typed filters: from, to, mentioning (posts containing @handle), since, until, sinceTime, untilTime, sinceId, maxId, hasMedia, hasImages, hasVideos, excludeReplies, excludeRetweets, maxItems, prioritize, partialResults, timeoutMs
+- Operators: "phrase", OR, -word, ( ), #hashtag, $cashtag, @handle, from:, to:, since:, until:, since_time:, until_time:, since_id:, max_id:, filter:media|images|videos|replies|quote, -filter:replies, -filter:retweets, quoted_tweet_id:. Not supported (ignored): near:, within:, geocode:. At most 512 characters including filters and operators.
+- Paging: pass nextCursor back as cursor with the same other parameters; null means the last page. Billing is per page of results: each page returned is one request credit.
+- Live: `twitter.watchSearch({ query, intervalSeconds })` yields each new tweet once.
+- Retryable 503s (e.g. results_not_ready) carry Retry-After (1 s or more; 3 s or more for other capacity 503s) and are not billed; the SDK retries them.
+
+## Other X endpoints (same SDK)
+- getTweetDetail, getTweetReplies, getTweetQuotes, getTweetThread, getVideoTranscript: https://fetchlayer.dev/documentation/twitter
+- getUserProfile, getAboutProfile, getUserTweets, getUserReplies, getFollowers, getFollowing, getVerifiedFollowers: https://fetchlayer.dev/documentation/twitter
+
+## Links
+- Repo: https://github.com/fetchlayer-dev/twitter-search-api
+- SDK: https://github.com/fetchlayer-dev/twitter-scraper-js
+- Docs: https://fetchlayer.dev/documentation/twitter
+- OpenAPI: https://fetchlayer.dev/documentation/twitter/openapi.json
+- MCP: https://fetchlayer.dev/mcp
+- Pricing: https://fetchlayer.dev/pricing
+- AGENTS.md: https://github.com/fetchlayer-dev/twitter-search-api/blob/main/AGENTS.md

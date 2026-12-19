@@ -212,6 +212,7 @@ Yes, MIT. The API itself is hosted by FetchLayer.
 
 - [@fetchlayer/sdk](https://github.com/fetchlayer-dev/fetchlayer-js) — every platform in one typed JavaScript & TypeScript client (`npm i @fetchlayer/sdk`)
 - [fetchlayer-go](https://github.com/fetchlayer-dev/fetchlayer-go) — the Go SDK, every platform (`go get github.com/fetchlayer-dev/fetchlayer-go`)
+- [fetchlayer-python](https://github.com/fetchlayer-dev/fetchlayer-python) — the Python SDK, every platform, sync and async (`pip install fetchlayer`)
 - [@fetchlayer/twitter](https://github.com/fetchlayer-dev/twitter-scraper-js): the full X (Twitter) SDK, with profiles, followers, replies, threads, quotes and video transcripts
 - [@fetchlayer/reddit](https://github.com/fetchlayer-dev/reddit-scraper-js): Reddit
 - [@fetchlayer/tiktok](https://github.com/fetchlayer-dev/tiktok-scraper-js) — TikTok videos, profiles, comments, hashtags and transcripts (`npm i @fetchlayer/tiktok`)

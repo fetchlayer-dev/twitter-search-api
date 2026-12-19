@@ -9,9 +9,10 @@
 [![npm](https://img.shields.io/npm/v/@fetchlayer/twitter?label=%40fetchlayer%2Ftwitter)](https://www.npmjs.com/package/@fetchlayer/twitter)
 [![license](https://img.shields.io/github/license/fetchlayer-dev/twitter-search-api)](LICENSE)
 [![docs](https://img.shields.io/badge/docs-fetchlayer.dev-111)](https://fetchlayer.dev/documentation/twitter)
-[![uptime](https://status.fetchlayer.dev/badge/fetchlayer/uptime.svg?days=30&label=uptime&component=api)](https://status.fetchlayer.dev/)
+[![requests today](https://img.shields.io/endpoint?url=https%3A%2F%2Ffetchlayer.dev%2Fapi%2Fbadge%2Frequests-today&style=flat)](https://fetchlayer.dev/)
+[![MCP tools](https://img.shields.io/endpoint?url=https%3A%2F%2Ffetchlayer.dev%2Fapi%2Fbadge%2Fmcp-tools&style=flat)](https://fetchlayer.dev/mcp)
 <!-- LIVE-BADGES -->
-[![MCP](https://img.shields.io/badge/MCP-ready-6E56CF)](https://fetchlayer.dev/mcp)
+[![uptime](https://status.fetchlayer.dev/badge/fetchlayer/uptime.svg?days=30&label=uptime&component=api)](https://status.fetchlayer.dev/)
 
 A **Twitter search API** that returns tweets as JSON seconds after they are posted. Search X by keyword, phrase, hashtag, account or date with standard X search operators, page through results with cursors, and watch a search live, from your app or your AI agent. It is an official [FetchLayer](https://fetchlayer.dev/) client: one API key, no X developer account.
 
@@ -213,6 +214,7 @@ Yes, MIT. The API itself is hosted by FetchLayer.
 - [fetchlayer-go](https://github.com/fetchlayer-dev/fetchlayer-go) — the Go SDK, every platform (`go get github.com/fetchlayer-dev/fetchlayer-go`)
 - [@fetchlayer/twitter](https://github.com/fetchlayer-dev/twitter-scraper-js): the full X (Twitter) SDK, with profiles, followers, replies, threads, quotes and video transcripts
 - [@fetchlayer/reddit](https://github.com/fetchlayer-dev/reddit-scraper-js): Reddit
+- [@fetchlayer/tiktok](https://github.com/fetchlayer-dev/tiktok-scraper-js) — TikTok videos, profiles, comments, hashtags and transcripts (`npm i @fetchlayer/tiktok`)
 - [@fetchlayer/youtube](https://github.com/fetchlayer-dev/youtube-scraper-js): YouTube comments and transcripts
 - [@fetchlayer/appstore](https://github.com/fetchlayer-dev/appstore-scraper-js): App Store reviews
 - All SDKs: [github.com/fetchlayer-dev](https://github.com/fetchlayer-dev)

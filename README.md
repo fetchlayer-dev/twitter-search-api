@@ -219,7 +219,7 @@ Use `watchSearch()`, or keep the newest id you have and pass it as `sinceId`. Th
 Billing is per page of results: each page returned is one request credit (a call that walks several pages bills one per page). Pay as you go ($1.99 per 1,000 requests), and top-up credits never expire. See [pricing](https://fetchlayer.dev/pricing). Failed requests are not billed.
 
 **Are there rate limits?**
-There are no fixed rate limits. The shared API adapts to demand, so requests can be slower when demand is high. Guaranteed requests per second are available on dedicated enterprise plans.
+There are no fixed rate limits. The shared API adapts to demand, so requests can be slower when demand is high. Guaranteed requests per second are available on dedicated enterprise plans. A 429 comes from your own account's quota or spend cap; retryable ones are retried for you.
 
 **What happens when a search is temporarily unavailable?**
 You get a `503` with `retryable: true` and a `Retry-After` header; it is not billed. The SDK waits and retries for you (`maxRetries`, default 3).
